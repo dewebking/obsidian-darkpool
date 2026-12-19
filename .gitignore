@@ -1,0 +1,14 @@
+node_modules
+dist
+artifacts
+cache
+coverage
+typechain-types
+types
+.env
+.env.local
+*.log
+.DS_Store
+apps/web/dist
+apps/web/node_modules
+.hardhat
